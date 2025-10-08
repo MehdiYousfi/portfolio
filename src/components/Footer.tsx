@@ -42,12 +42,10 @@ const Footer = () => {
   ];
 
   const services = [
-    'Développement Web',
-    'Applications React',
+    'Site web vtrine',
+    'Applications web',
     'Sites E-commerce',
-    'APIs REST',
-    'Design UX/UI',
-    'Optimisation SEO',
+    'Maintenance',
   ];
 
   const scrollToSection = (sectionId: string) => {

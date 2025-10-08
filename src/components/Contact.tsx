@@ -38,14 +38,14 @@ const Contact = () => {
     {
       icon: <Mail className="w-6 h-6" />,
       label: 'Email',
-      value: 'contact@devpro.fr',
-      href: 'mailto:contact@devpro.fr',
+      value: 'mehdiyousfipro@gmail.com',
+      href: 'mailto:mehdiyousfipro@gmail.com',
     },
     {
       icon: <Phone className="w-6 h-6" />,
       label: 'Téléphone',
-      value: '+33 6 12 34 56 78',
-      href: 'tel:+33612345678',
+      value: '+33 6 24 46 29 67',
+      href: 'tel:+33624462967',
     },
     {
       icon: <MapPin className="w-6 h-6" />,
@@ -65,7 +65,7 @@ const Contact = () => {
           <div className="w-24 h-1 bg-gradient-to-r from-blue-400 to-purple-400 mx-auto mb-4"></div>
           <p className="text-gray-400 max-w-2xl mx-auto">
             Une idée de projet ? Une question ? N'hésitez pas à me contacter. 
-            Je réponds généralement sous 24h.
+            Je réponds généralement sous 48h.
           </p>
         </div>
 
